@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>作品集</title>
+        
+        <style>
+
+             * {
+                box-sizing: border-box;
+                font-family: 微軟正黑體;
+            
+
+               body {
+                background-color: rgb(122, 122, 162);
+                margin: 0;
+                padding: 40px 0;
+                }
+
+            .container {
+                max-width: 1024px;
+                margin: 0 auto;
+                display: flex;
+                /* 使用flexbox讓區塊排隊 */
+                flex-wrap: wrap;
+                /* 空間不夠就換行 */
+            }
+
+            nav {
+                flex: 0 0 100%;
+                /* 佔滿一整行 */
+                text-align: center;
+                margin-bottom: 20px;
+                background-color: aliceblue;
+        
+            }
+
+            nav a {
+                margin: 0 15px;
+                text-decoration: none;
+                color: black;
+                font-weight: bold;
+                }
+
+            .block {
+                border: solid 3px black;
+                height: 300px;
+                text-align: center;
+                font-size: 20px;
+                padding: 10px;
+            }   
+            
+            .a {
+                flex: 0 0 100%;
+            }
+            .block.a img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                /* 比例不變，但超出的地方裁掉 */
+                display: block;
+                /* 消除圖片底下奇怪的空隙 */
+            }
+
+            .block.a {
+                padding: 0;
+                /* banner邊間隙取消 */
+                }
+            
+
+            .b {
+                flex: 0 0 100%;
+            }
+
+            .c, .f {
+                flex: 0 0 100%;
+            }
+
+            .d, .e {
+                flex: 0 0 100%;
+            }
+
+            h3 {
+                flex: 0 0 100%;
+                text-align: center;
+                margin-bottom: 30px;
+                }
+/* 進階 */
+/* ===== RWD 第一層：平板 ===== */
+@media screen and (max-width: 800px) {
+
+  .b {
+    flex: 0 0 100%;   /* B 改成一整行 */
+  }
+
+  .c, .d, .e, .f {
+    flex: 0 0 50%;    /* 其他變成兩欄 */
+  }
+}
+
+/* ===== RWD 第二層：手機（一欄）===== */
+@media screen and (max-width: 400px) {
+
+  .b, .c, .d, .e, .f {
+    flex: 0 0 100%;   /* 全部變成一欄 */
+  }
+}
+        
+        </style>
+    </head>
+    <body>
+        
+        <<nav class="navbar">
+  <a href="index.html">首頁</a>
+  <a href="works.html">作品</a>
+  <a href="about.html">關於我</a>
+</nav>
+        
+        <div class="block a">
+
+        </div>
+        <div class="block b"><img src="images/IMG_2868.jpg" alt="作品一"></div>
+        <div class="block c"><img src="images/IMG_2876.JPG" alt="作品二"></div>
+        <div class="block d"><img src="images/IMG_2877.JPG" alt="作品三"></div>
+        <div class="block e"><img src="images/星街7週年.jpg" alt="作品四"></div>
+        </div>
+    </body>
+</html>
